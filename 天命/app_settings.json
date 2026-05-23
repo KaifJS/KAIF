@@ -1,0 +1,12 @@
+{
+  "result_font_size": 36,
+  "result_font_family": "楷体",
+  "result_font_color": "#37419b",
+  "auto_save": true,
+  "bounce_speed": 5,
+  "music_enabled": false,
+  "music_volume": 0.5,
+  "music_file": "",
+  "control_on_right": false,
+  "font_size": 36
+}
